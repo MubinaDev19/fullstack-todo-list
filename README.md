@@ -1,0 +1,1 @@
+Ushbu loyiha mening ilk gibrid(Frontend va Beckendda) qurilgan ishim. U oddiy to-do list yordamchi bo'lib, shu bilan birga sodda va qulay. 
